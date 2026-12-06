@@ -1,0 +1,10 @@
+# File tidak relevan / berukuran besar / konfigurasi lokal IDE
+.vscode/
+kredivo_reviews_50k.csv
+Cuplikan layar *.png
+*.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
